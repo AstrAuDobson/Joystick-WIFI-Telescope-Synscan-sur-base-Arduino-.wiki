@@ -1,7 +1,7 @@
 Welcome to the Joystick-WIFI-Telescope-Synscan-sur-base-Arduino- wiki!
 
-Ce Joystick permet de contrôler en WIFI un télescope équipé du système SYNSCAN WIFI.
-
+## Ce Joystick permet de contrôler en WIFI un télescope équipé du système SYNSCAN WIFI.
+![](https://github.com/AstrAuDobson/Joystick-WIFI-Telescope-Synscan-sur-base-Arduino-/blob/main/Joystick_wifi_visuel.jpg)
 Pour comprendre le fonctionnement du projet, voici trois vidéos qui vous montreront comment cela fonctionne : 
 
 PARTIE 1 : COMPRENDRE LE PROTOCOLE DE COMMUNICATION DE LA CARTE MOTEUR
