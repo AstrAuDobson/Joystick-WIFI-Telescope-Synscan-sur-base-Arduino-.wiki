@@ -28,12 +28,12 @@ https://www.thingiverse.com/thing:5381094
 
 ## Rappel des connexions
 
-Joystick vertical      34 </br>
-Joystick horizontal    35 </br>
-Joystick bouton        32 </br>
-</br>
-Led on/off             26 </br>
-Led statut wifi        25 </br>
-Led mode vitesse       27 </br>
-</br>
-Nota : ces pins sont disponibles sur les cartes EPS32 AZDelivery, si votre carte ESP ne dispose pas d'autant de pins, vous pouvez parfaitement modifier le code arduino et attribuer d'autres pins
+Joystick vertical      34 <br>
+Joystick horizontal    35 <br>
+Joystick bouton        32 <br>
+<br>
+Led on/off             26 <br>
+Led statut wifi        25 <br>
+Led mode vitesse       27 <br>
+<br>
+Nota : ces pins sont disponibles sur les cartes EPS32 AZDelivery, si votre carte ESP ne dispose pas d'autant de pins, vous pouvez parfaitement modifier le code arduino et attribuer d'autres pins<br>
