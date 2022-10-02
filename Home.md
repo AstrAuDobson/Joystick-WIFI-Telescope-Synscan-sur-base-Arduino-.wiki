@@ -16,3 +16,12 @@ https://youtu.be/8nhZ8b6X71U
 Pour obtenir les 3d du boîtier, voici le lien thingiverse
 https://www.thingiverse.com/thing:5381094
 
+
+## Photo de la partie électronique
+
+![](https://github.com/AstrAuDobson/Joystick-WIFI-Telescope-Synscan-sur-base-Arduino-/blob/main/photo_electronique.jpg)
+
+
+## Schéma électronique
+
+![](https://github.com/AstrAuDobson/Joystick-WIFI-Telescope-Synscan-sur-base-Arduino-/blob/main/schema_electronique.jpg)
