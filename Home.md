@@ -25,3 +25,13 @@ https://www.thingiverse.com/thing:5381094
 ## Schéma électronique
 
 ![](https://github.com/AstrAuDobson/Joystick-WIFI-Telescope-Synscan-sur-base-Arduino-/blob/main/schema_electronique.jpg)
+
+## Rappel des connexions
+
+Joystick vertical      34
+Joystick horizontal    35
+Joystick bouton        32
+
+Led on/off             26
+Led statut wifi        25
+Led mode vitesse       27
